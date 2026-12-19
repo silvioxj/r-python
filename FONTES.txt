@@ -1,0 +1,34 @@
+IBGE — Cidades e Estados. Censo Demográfico 2022. Consulta em 17 dez. 2026.
+População residente em pessoas e densidade demográfica em habitantes por quilômetro quadrado. Os pontos de milhares foram removidos e a vírgula decimal foi substituída por ponto. A ordem dos registros é de população decrescente. A seleção intencional não é representativa de todos os municípios.
+
+2507507 João Pessoa https://www.ibge.gov.br/cidades-e-estados/pb/joao-pessoa.html
+2504009 Campina Grande https://www.ibge.gov.br/cidades-e-estados?c=2504009
+2510808 Patos https://www.ibge.gov.br/cidades-e-estados/pb/patos
+2516201 Sousa https://www.ibge.gov.br/cidades-e-estados?c=2516201
+2503209 Cabedelo https://www.ibge.gov.br/cidades-e-estados/pb/cabedelo.html
+2503704 Cajazeiras https://www.ibge.gov.br/cidades-e-estados/pb/cajazeiras.html
+
+vendas.csv e unidades.csv são exemplos didáticos da disciplina.
+Iris — Fisher, R. A. (1936). Iris. UCI Machine Learning Repository. https://doi.org/10.24432/C56C76
+Licença CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fonte: iris.data da UCI. Adicionamos os nomes de colunas usados no curso e normalizamos as quebras de linha. As 150 observações foram mantidas com os valores originais.
+tips.csv e flights.csv são baixados do repositório Seaborn Data pelo navegador. As condições de uso de cada fonte permanecem válidas.
+https://github.com/mwaskom/seaborn-data
+Gorjetas: Bryant e Smith (1995), Practical Data Analysis. https://rdrr.io/cran/reshape2/man/tips.html
+Passageiros: série mensal em milhares, 1949–1960. https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/AirPassengers.html
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/tips.csv
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/flights.csv
+
+ Os valores usados nas atividades são transcrições parciais. Os programas de apoio contêm as entradas para execução sem conexão.
+AESA. Boletim Meteorológico Diário, 25/01/2024. Quadro de acumulados do mês de 01/01 a 25/01, restrito aos valores acima de 70 mm. Cajazeiras 178,2 mm, Patos/EMBRAPA 126,6 mm e Sousa/São Gonçalo 105,7 mm.
+https://www.aesa.pb.gov.br/assets/uploads/2025/02/Boletim-Meteorologico-Diario-25012024.pdf
+INMET. João Pessoa, janeiro de 2025. Estação A320, 200,4 mm no mês, 99,2 mm no dia 28 e normal climatológica 1991–2020 de 86,4 mm.
+https://portal.inmet.gov.br/uploads/Balan%C3%A7o-janeiro-2025-jampa.pdf
+IBGE. PNAD Contínua, quarto trimestre de 2024, taxa de desocupação. PB 8,4%, RN 8,5%, PE 10,2%.
+https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Trimestral/Novos_Indicadores_Sobre_a_Forca_de_Trabalho/pnadc_202404_trimestre_novos_indicadores.pdf#page=9
+IBGE. Síntese de indicadores sociais, 2025. Taxa de analfabetismo, população com 15 anos ou mais, 2024. PB 10,5%, RN 10,1%, PE 12,7%.
+https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/71016b2eb0a5feb8f7685271b1233db7.pdf#page=70
+IBGE. Rendimento domiciliar per capita nominal de 2025. PB R$ 1.543, RN R$ 1.819, PE R$ 1.600.
+https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/45942-ibge-divulga-rendimento-domiciliar-per-capita-2025-para-brasil-e-unidades-da-federacao
+UCI. Iris. Seção Additional Information. O CSV preserva as divergências nas flores 35 e 38. As diferenças são discutidas no livro.
+https://archive.ics.uci.edu/dataset/53/iris
