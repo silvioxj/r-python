@@ -1,5 +1,10 @@
 # Aula demonstrativa de R | Um mês muito bom compensa os outros?
-# Prof. Sílvio Fernando • Introdução à Programação para Estatística e Ciência de Dados
+# Introdução à Programação para Estatística e Ciência de Dados
+# Autoria do livro
+# Érika Fialho Morais Xavier
+# Nyedja Fialho Morais Barbosa
+# Sílvio Fernando Alves Xavier Júnior
+# Vladimir Costa de Alencar
 # Guarde este roteiro e vendas.csv na mesma pasta. Abra um projeto nessa pasta
 # no RStudio. Selecione uma linha de cada vez e use Ctrl+Enter ou Cmd+Enter.
 
